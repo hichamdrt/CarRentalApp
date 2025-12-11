@@ -1,0 +1,87 @@
+@model IEnumerable<CarRental.Core.Entities.Booking>
+@{
+    ViewData["Title"] = "Mes Réservations";
+}
+
+<style>
+    .booking-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: none;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+    }
+    .booking-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    }
+    .status-badge {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-gradient-primary">Mes Voyages</h1>
+        <p class="lead text-muted">Retrouvez l'historique de vos aventures.</p>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="text-center py-5">
+            <div class="mb-4">
+                <i class="fas fa-road fa-4x text-light bg-primary p-4 rounded-circle shadow-sm"></i>
+            </div>
+            <h3 class="text-muted fw-bold">Aucun voyage pour le moment.</h3>
+            <p class="text-muted mb-4">Votre prochaine aventure commence ici.</p>
+            <a asp-controller="Vehicle" asp-action="Index" class="btn btn-primary btn-lg rounded-pill px-5 shadow-sm">
+                <i class="fas fa-search me-2"></i>Trouver une Voiture
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm booking-card rounded-3 overflow-hidden">
+                        <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center pt-4 px-4">
+                             <span class="badge rounded-pill px-3 py-2 status-badge @(item.Status.ToString() == "Confirmed" ? "bg-success" : "bg-warning text-dark")">
+                                <i class="fas @(item.Status.ToString() == "Confirmed" ? "fa-check-circle" : "fa-clock") me-1"></i>
+                                @(item.Status.ToString() == "Confirmed" ? "Confirmé" : "En Attente")
+                            </span>
+                            <small class="text-muted fw-bold">#@item.Id</small>
+                        </div>
+                        <div class="card-body px-4 pb-4">
+                            <h4 class="card-title fw-bold mb-1 text-dark">
+                                @item.Vehicle?.Brand <span class="text-primary">@item.Vehicle?.Model</span>
+                            </h4>
+                            <p class="text-muted small mb-3"><i class="fas fa-calendar-alt me-2"></i>Du @item.StartDate.ToShortDateString() au @item.EndDate.ToShortDateString()</p>
+                            
+                            <hr class="my-3 opacity-25">
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fs-4 fw-bold text-dark">@item.TotalPrice.ToString("C")</span>
+                                
+                                @if (item.Status == CarRental.Core.Enums.BookingStatus.Pending)
+                                {
+                                     <a asp-controller="Vehicle" asp-action="Payment" asp-route-id="@item.Id" class="btn btn-primary btn-sm rounded-pill px-3">
+                                        <i class="fas fa-credit-card me-1"></i> Payer
+                                    </a>
+                                }
+                                else if (item.Status == CarRental.Core.Enums.BookingStatus.Confirmed)
+                                {
+                                    <a asp-controller="Vehicle" asp-action="DownloadContract" asp-route-id="@item.Id" class="btn btn-outline-dark btn-sm rounded-pill px-3">
+                                        <i class="fas fa-file-pdf me-1"></i> Contrat
+                                    </a>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

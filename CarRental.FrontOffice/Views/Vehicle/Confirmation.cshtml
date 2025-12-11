@@ -1,0 +1,27 @@
+@model int
+@{
+    ViewData["Title"] = "Réservation Confirmée";
+}
+
+<div class="container py-5 text-center">
+    <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+        <div class="card-body p-5">
+            <i class="fas fa-check-circle text-success fa-5x mb-4"></i>
+            <h2 class="fw-bold text-success mb-3">Réservation Confirmée !</h2>
+            <p class="lead mb-4">Votre réservation #@Model a été créée avec succès.</p>
+
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a asp-action="DownloadContract" asp-route-id="@Model" class="btn btn-outline-primary">
+                    <i class="fas fa-file-pdf me-2"></i>Télécharger le Contrat
+                </a>
+                <div class="text-center">
+                     <p class="mb-1 fw-bold text-muted small">Scannez pour Check-in</p>
+                     <img src="@Url.Action("QrCode", new { id = Model })" alt="Code QR" style="width: 150px; height: 150px;" class="img-thumbnail" />
+                </div>
+            </div>
+
+            <p class="text-muted mb-4">Nous avons hâte de vous voir.</p>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-primary px-5 rounded-pill">Retour à l'Accueil</a>
+        </div>
+    </div>
+</div>

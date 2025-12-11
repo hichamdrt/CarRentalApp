@@ -1,0 +1,17 @@
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Services.deps.json
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Services.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Services.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Data.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Core.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\bin\Debug\net9.0\CarRentalApp.Data.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.csproj.AssemblyReference.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.AssemblyInfoInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.AssemblyInfo.cs
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.csproj.CoreCompileInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRenta.758FF8A5.Up2Date
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\refint\CarRentalApp.Services.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\CarRentalApp.Services.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Services\obj\Debug\net9.0\ref\CarRentalApp.Services.dll

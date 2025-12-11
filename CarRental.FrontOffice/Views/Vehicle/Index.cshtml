@@ -1,0 +1,84 @@
+
+@model IEnumerable<CarRental.Core.Entities.Vehicle>
+@{
+    ViewData["Title"] = "Notre Flotte Premium";
+}
+
+<!-- Hero Section -->
+<div class="hero rounded-3 mb-5 text-center position-relative">
+    <div class="container position-relative z-2">
+        <h1 class="display-4 fw-bold mb-3">Choisissez Votre Monture</h1>
+        <p class="lead text-white-50 mb-0">Vivez le frisson de conduire notre sélection premium.</p>
+    </div>
+</div>
+
+<div class="container mb-5">
+    @if (!Model.Any())
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-car-crash fa-3x text-muted mb-3"></i>
+            <h3 class="text-muted">Aucun véhicule disponible pour le moment.</h3>
+            <p>Veuillez vérifier plus tard.</p>
+        </div>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col fade-in">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="position-relative">
+                            <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "https://via.placeholder.com/400x250?text=Car" : item.ImageUrl)" 
+                                 class="card-img-top" 
+                                 alt="@item.Brand @item.Model" 
+                                 style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute top-0 end-0 badge bg-primary m-3 rounded-pill shadow-sm px-3 py-2">
+                                @item.VehicleType?.Name
+                            </span>
+                        </div>
+                        
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold mb-1">@item.Brand @item.Model</h5>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="text-warning small me-2">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <small class="text-muted">(5.0)</small>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center bg-light rounded-3 p-3 mb-3">
+                                <div class="text-center">
+                                    <i class="fas fa-calendar-alt text-muted mb-1 d-block"></i>
+                                    <small class="fw-bold">@item.Year</small>
+                                </div>
+                                <div class="vr"></div>
+                                <div class="text-center">
+                                    <i class="fas fa-cogs text-muted mb-1 d-block"></i>
+                                    <small class="fw-bold">Auto</small>
+                                </div>
+                                <div class="vr"></div>
+                                <div class="text-center">
+                                    <i class="fas fa-gas-pump text-muted mb-1 d-block"></i>
+                                    <small class="fw-bold">Essence</small>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-center mb-0">
+                                <span class="text-primary fw-bold display-6">@item.DailyRate.ToString("C0")</span>
+                                <small class="text-muted fs-6">/ jour</small>
+                            </h4>
+                        </div>
+                        
+                        <div class="card-footer bg-transparent border-0 pb-4 pt-0">
+                            <a asp-controller="Vehicle" asp-action="Book" asp-route-id="@item.Id" 
+                               class="btn btn-primary w-100 rounded-pill shadow-lg fw-bold py-2">
+                                <i class="fas fa-key me-2"></i>Réserver
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

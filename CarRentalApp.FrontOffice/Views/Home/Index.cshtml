@@ -1,0 +1,41 @@
+﻿@model IEnumerable<CarRentalApp.Core.Entities.Vehicle>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Welcome to Car Rental App</h1>
+    <p>Find your perfect ride today!</p>
+</div>
+
+<div class="row">
+    @foreach (var vehicle in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="@(string.IsNullOrEmpty(vehicle.ImageUrl) ? "https://via.placeholder.com/300x200?text=No+Image" : vehicle.ImageUrl)" class="card-img-top" alt="@vehicle.Brand @vehicle.Model" style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">@vehicle.Brand @vehicle.Model</h5>
+                    <p class="card-text">
+                        <strong>Year:</strong> @vehicle.Year<br />
+                        <strong>Type:</strong> @vehicle.VehicleType?.Name<br />
+                        <strong>Price:</strong> $@vehicle.VehicleType?.BasePricePerDay / day
+                    </p>
+                </div>
+                <div class="card-footer bg-white border-top-0">
+                    <div class="d-grid">
+                        <a asp-controller="Rental" asp-action="Book" asp-route-vehicleId="@vehicle.Id" class="btn btn-primary">Rent Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    
+    @if (!Model.Any())
+    {
+        <div class="col-12 text-center">
+            <p class="lead">No vehicles available at the moment.</p>
+        </div>
+    }
+</div>

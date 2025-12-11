@@ -1,0 +1,152 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model IEnumerable<CarRental.Core.Entities.Vehicle>
+@{
+    ViewData["Title"] = "Accueil";
+}
+
+<!-- Hero Section with Theme Toggle -->
+<div class="hero rounded-3 mb-5 position-relative" id="heroSection">
+    <div class="position-absolute top-0 end-0 p-3">
+        <button onclick="toggleTheme()" class="btn btn-light rounded-circle shadow-sm" title="Changer de Thème">
+            <i class="fas fa-palette text-primary"></i>
+        </button>
+    </div>
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">Conduisez Vos Rêves</h1>
+        <p class="lead mb-4">Service de location de voitures premium à prix abordables. Choisissez parmi notre large gamme de véhicules.</p>
+        <a asp-controller="Vehicle" asp-action="Index" class="btn btn-light btn-lg px-5 rounded-pill fw-bold text-primary">Voir les Véhicules</a>
+    </div>
+</div>
+
+<!-- Featured Vehicles -->
+<div class="container mb-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Véhicules en Vedette</h2>
+        <p class="text-muted">Nos meilleurs choix pour votre prochaine aventure</p>
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @if (Model != null)
+        {
+            foreach (var car in Model)
+            {
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="@car.ImageUrl" class="card-img-top" alt="@car.Brand @car.Model" style="height: 200px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">@car.Brand @car.Model</h5>
+                            <p class="text-primary fw-bold">@car.DailyRate.ToString("C") / jour</p>
+                            <a asp-controller="Vehicle" asp-action="Details" asp-route-id="@car.Id" class="btn btn-outline-primary rounded-pill btn-sm px-4">Détails</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="container mb-5">
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+        <div class="col">
+            <div class="card h-100 text-center p-4 border-0 shadow-hover">
+                <div class="card-body">
+                    <i class="fas fa-car fa-3x text-primary mb-3"></i>
+                    <h3 class="card-title h4">Large Sélection</h3>
+                    <p class="card-text text-muted">De l'économique au luxe, nous avons la voiture parfaite pour vous.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 text-center p-4 border-0 shadow-hover">
+                <div class="card-body">
+                    <i class="fas fa-tags fa-3x text-primary mb-3"></i>
+                    <h3 class="card-title h4">Meilleurs Prix</h3>
+                    <p class="card-text text-muted">Tarifs compétitifs sans frais cachés. Le meilleur rapport qualité-prix.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 text-center p-4 border-0 shadow-hover">
+                <div class="card-body">
+                    <i class="fas fa-headset fa-3x text-primary mb-3"></i>
+                    <h3 class="card-title h4">Support 24/7</h3>
+                    <p class="card-text text-muted">Notre équipe de support dédiée est toujours là pour vous aider.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Testimonials Section -->
+<div class="bg-light py-5 mb-5 rounded-3">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5">Ce que disent nos clients</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <div class="mb-3 text-warning">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="fst-italic">"Service excellent ! La voiture était neuve et propre. Hautement recommandé."</p>
+                        <h6 class="fw-bold mt-3">- Sarah J.</h6>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <div class="mb-3 text-warning">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="fst-italic">"La réservation était super facile et le check-in par QR code m'a fait gagner un temps fou !"</p>
+                        <h6 class="fw-bold mt-3">- Mike T.</h6>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <div class="mb-3 text-warning">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="fst-italic">"Super prix pour des voitures de luxe. Je louerai à nouveau chez HichamCAR."</p>
+                        <h6 class="fw-bold mt-3">- Lisa M.</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Newsletter Section -->
+<div class="container py-5 text-center">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">Rejoignez notre Newsletter</h2>
+            <p class="text-muted mb-4">Abonnez-vous pour recevoir des offres spéciales, des cadeaux et des opportunités uniques.</p>
+            <form class="d-flex gap-2">
+                <input type="email" class="form-control rounded-pill" placeholder="Votre adresse email" required>
+                <button class="btn btn-primary rounded-pill px-4" type="button" onclick="alert('Inscription réussie !')">S'abonner</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    const themes = [
+        "linear-gradient(135deg, #667eea 0%, #764ba2 100%)", // Purple/Blue
+        "linear-gradient(135deg, #FF512F 0%, #DD2476 100%)", // Red/Pink
+        "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)", // Green
+        "linear-gradient(135deg, #232526 0%, #414345 100%)"  // Dark Grey
+    ];
+    let currentTheme = 0;
+
+    function toggleTheme() {
+        currentTheme = (currentTheme + 1) % themes.length;
+        document.getElementById('heroSection').style.background = themes[currentTheme];
+    }
+</script>

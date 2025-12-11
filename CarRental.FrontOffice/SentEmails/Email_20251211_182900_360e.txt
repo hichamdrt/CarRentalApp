@@ -1,0 +1,28 @@
+To: droukathicham@gmail.com
+Subject: 🚗 Demande de Location Reçue - CarRental
+Date: 11/12/2025 18:29:00
+
+
+Bonjour,
+
+Votre demande de location a été reçue avec succès !
+
+📋 DÉTAILS DE LA RÉSERVATION
+════════════════════════════════
+🚗 Véhicule: FORD X5
+📅 Date de début: 12/12/2025
+📅 Date de fin: 14/12/2025
+📆 Durée: 2 jour(s)
+💰 Prix total: 300,00 €
+🔖 Numéro de réservation: #6012
+
+⏳ PROCHAINE ÉTAPE
+════════════════════════════════
+Veuillez procéder au paiement pour confirmer votre réservation.
+
+Merci de votre confiance !
+L'équipe CarRental
+
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)

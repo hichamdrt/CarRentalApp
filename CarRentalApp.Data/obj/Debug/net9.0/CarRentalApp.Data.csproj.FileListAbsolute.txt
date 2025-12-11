@@ -1,0 +1,17 @@
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.csproj.AssemblyReference.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.AssemblyInfoInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.AssemblyInfo.cs
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.csproj.CoreCompileInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Data.deps.json
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Data.runtimeconfig.json
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Data.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Data.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\bin\Debug\net9.0\CarRentalApp.Core.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRenta.403E290E.Up2Date
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\refint\CarRentalApp.Data.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\CarRentalApp.Data.genruntimeconfig.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Data\obj\Debug\net9.0\ref\CarRentalApp.Data.dll

@@ -1,0 +1,52 @@
+@model IEnumerable<CarRentalApp.Core.Entities.Rental>
+
+@{
+    ViewData["Title"] = "My Rentals";
+}
+
+<h2>My Rentals</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        You haven't rented any vehicles yet. <a asp-controller="Home" asp-action="Index">Find a car now!</a>
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Vehicle</th>
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                    <th>Total Price</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var rental in Model)
+                {
+                    <tr>
+                        <td>#@rental.Id</td>
+                        <td>@rental.Vehicle?.Brand @rental.Vehicle?.Model</td>
+                        <td>@rental.StartDate.ToShortDateString()</td>
+                        <td>@rental.EndDate.ToShortDateString()</td>
+                        <td>$@rental.TotalPrice</td>
+                        <td>
+                            <span class="badge bg-@(rental.Status == CarRentalApp.Core.Enums.RentalStatus.Confirmed ? "success" : "warning")">
+                                @rental.Status
+                            </span>
+                        </td>
+                        <td>
+                            <a asp-action="Confirmation" asp-route-id="@rental.Id" class="btn btn-sm btn-info">Details</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

@@ -1,0 +1,30 @@
+@model CarRentalApp.Core.Entities.Rental
+
+@{
+    ViewData["Title"] = "Booking Confirmation";
+}
+
+<div class="text-center mt-5">
+    <div class="display-1 text-success mb-3">
+        <i class="bi bi-check-circle-fill"></i>
+    </div>
+    <h1 class="display-4">Booking Confirmed!</h1>
+    <p class="lead">Your rental request has been received successfully.</p>
+    
+    <div class="card mx-auto mt-4" style="max-width: 500px;">
+        <div class="card-body text-start">
+            <h5 class="card-title">Booking Details</h5>
+            <hr />
+            <p><strong>Booking ID:</strong> #@Model.Id</p>
+            <p><strong>Vehicle:</strong> @Model.Vehicle?.Brand @Model.Vehicle?.Model</p>
+            <p><strong>Dates:</strong> @Model.StartDate.ToShortDateString() - @Model.EndDate.ToShortDateString()</p>
+            <p><strong>Total Price:</strong> $@Model.TotalPrice</p>
+            <p><strong>Status:</strong> <span class="badge bg-warning text-dark">@Model.Status</span></p>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="MyRentals" class="btn btn-primary">View My Rentals</a>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">Back to Home</a>
+    </div>
+</div>

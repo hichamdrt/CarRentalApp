@@ -1,0 +1,46 @@
+<Window x:Class="CarRental.BackOffice.Views.VehicleEditorView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewmodels="clr-namespace:CarRental.BackOffice.ViewModels"
+        mc:Ignorable="d"
+        Title="Vehicle Editor" Height="450" Width="400"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Vehicle Details" FontSize="18" FontWeight="Bold" Margin="0,0,0,15"/>
+            
+            <TextBlock Text="Brand"/>
+            <TextBox Text="{Binding Vehicle.Brand}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Model"/>
+            <TextBox Text="{Binding Vehicle.Model}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="License Plate"/>
+            <TextBox Text="{Binding Vehicle.LicensePlate}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Year"/>
+            <TextBox Text="{Binding Vehicle.Year}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Daily Rate"/>
+            <TextBox Text="{Binding Vehicle.DailyRate}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Type"/>
+            <ComboBox ItemsSource="{Binding VehicleTypes}" SelectedItem="{Binding SelectedVehicleType}" 
+                      DisplayMemberPath="Name" Padding="5" Margin="0,0,0,10"/>
+            
+            <CheckBox Content="Is Available" IsChecked="{Binding Vehicle.IsAvailable}" Margin="0,10,0,0"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Save" Command="{Binding SaveCommand}" Width="80" Height="30" Margin="0,0,10,0"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}" CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}" Width="80" Height="30"/>
+        </StackPanel>
+    </Grid>
+</Window>

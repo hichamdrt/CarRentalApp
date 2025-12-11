@@ -1,0 +1,8 @@
+To: admin@carrental.com
+Subject: Confirmation de Réservation
+Date: 10/12/2025 09:37:49
+
+Votre réservation #6006 a été payée et confirmée.
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)

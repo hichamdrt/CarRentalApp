@@ -1,0 +1,11 @@
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\bin\Debug\net9.0\CarRentalApp.Core.deps.json
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\bin\Debug\net9.0\CarRentalApp.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\bin\Debug\net9.0\CarRentalApp.Core.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.AssemblyInfoInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.AssemblyInfo.cs
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\refint\CarRentalApp.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\CarRentalApp.Core.pdb
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRentalApp.Core\obj\Debug\net9.0\ref\CarRentalApp.Core.dll

@@ -1,0 +1,8 @@
+To: droukathicham@gmail.com
+Subject: Confirmation de Réservation
+Date: 10/12/2025 08:48:51
+
+Votre réservation #3003 a été créée.
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)

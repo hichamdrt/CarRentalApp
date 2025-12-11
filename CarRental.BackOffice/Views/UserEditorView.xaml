@@ -1,0 +1,42 @@
+<Window x:Class="CarRental.BackOffice.Views.UserEditorView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewmodels="clr-namespace:CarRental.BackOffice.ViewModels"
+        mc:Ignorable="d"
+        Title="User Editor" Height="500" Width="350"
+        WindowStartupLocation="CenterScreen" ResizeMode="CanResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+            <TextBlock Text="User Details" FontSize="18" FontWeight="Bold" Margin="0,0,0,15"/>
+            
+            <TextBlock Text="First Name"/>
+            <TextBox Text="{Binding User.FirstName}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Last Name"/>
+            <TextBox Text="{Binding User.LastName}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Email"/>
+            <TextBox Text="{Binding User.Email}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Password Hash (Simple Text for Demo)"/>
+            <TextBox Text="{Binding User.PasswordHash}" Padding="5" Margin="0,0,0,10"/>
+            
+            <TextBlock Text="Role"/>
+            <ComboBox ItemsSource="{Binding Roles}" SelectedItem="{Binding User.Role}" Padding="5" Margin="0,0,0,10"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Save" Command="{Binding SaveCommand}" Width="80" Height="30" Margin="0,0,10,0"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}" CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}" Width="80" Height="30"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,112 @@
+<UserControl x:Class="CarRental.BackOffice.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CarRental.BackOffice.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Dashboard" FontSize="28" FontWeight="Bold" Foreground="#333" Margin="0,0,0,20"/>
+
+        <!-- KPI Cards -->
+        <Grid Grid.Row="1" Margin="0,0,0,30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Revenue -->
+            <Border Grid.Column="0" Background="#4e73df" CornerRadius="8" Padding="15" Margin="0,0,10,0">
+                <StackPanel>
+                    <TextBlock Text="Total Revenue" Foreground="White" Opacity="0.8" FontSize="12" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding TotalRevenue, StringFormat={}{0:C}}" Foreground="White" FontSize="24" FontWeight="Bold" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Total Vehicles -->
+            <Border Grid.Column="1" Background="#1cc88a" CornerRadius="8" Padding="15" Margin="10,0,10,0">
+                <StackPanel>
+                    <TextBlock Text="Total Vehicles" Foreground="White" Opacity="0.8" FontSize="12" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding TotalVehicles}" Foreground="White" FontSize="24" FontWeight="Bold" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Active Rentals -->
+            <Border Grid.Column="2" Background="#36b9cc" CornerRadius="8" Padding="15" Margin="10,0,10,0">
+                <StackPanel>
+                    <TextBlock Text="Active Rentals" Foreground="White" Opacity="0.8" FontSize="12" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding RentedVehicles}" Foreground="White" FontSize="24" FontWeight="Bold" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Pending Request -->
+            <Border Grid.Column="3" Background="#f6c23e" CornerRadius="8" Padding="15" Margin="10,0,0,0">
+                <StackPanel>
+                    <TextBlock Text="Pending Requests" Foreground="White" Opacity="0.8" FontSize="12" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding PendingBookings}" Foreground="White" FontSize="24" FontWeight="Bold" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Recent Bookings -->
+        <Border Grid.Row="2" Background="White" CornerRadius="8" Padding="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                
+                <Border BorderBrush="#e3e6f0" BorderThickness="0,0,0,1" Padding="15,10">
+                    <TextBlock Text="Recent Bookings" FontWeight="Bold" Foreground="#4e73df"/>
+                </Border>
+
+                <DataGrid Grid.Row="1" ItemsSource="{Binding RecentBookings}" AutoGenerateColumns="False" 
+                          CanUserAddRows="False" IsReadOnly="True" HeadersVisibility="Column"
+                          BorderThickness="0" Background="Transparent" RowBackground="White" AlternatingRowBackground="#fafbfc"
+                          GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#eaecf4">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                        <DataGridTextColumn Header="Client" Binding="{Binding User.Email}" Width="*"/>
+                        <DataGridTextColumn Header="Vehicle" Binding="{Binding Vehicle.FullName}" Width="*"/>
+                        <DataGridTextColumn Header="Date" Binding="{Binding CreatedAt, StringFormat=dd/MM/yyyy HH:mm}" Width="150"/>
+                        <DataGridTextColumn Header="Total" Binding="{Binding TotalPrice, StringFormat=C}" Width="100"/>
+                        <DataGridTemplateColumn Header="Status" Width="100">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Border CornerRadius="10" Padding="8,2">
+                                        <Border.Style>
+                                            <Style TargetType="Border">
+                                                <Setter Property="Background" Value="#858796"/> <!-- Default -->
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding Status}" Value="Confirmed">
+                                                        <Setter Property="Background" Value="#1cc88a"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding Status}" Value="Pending">
+                                                        <Setter Property="Background" Value="#f6c23e"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding Status}" Value="Cancelled">
+                                                        <Setter Property="Background" Value="#e74a3b"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Border.Style>
+                                        <TextBlock Text="{Binding Status}" Foreground="White" HorizontalAlignment="Center" FontSize="11" FontWeight="Bold"/>
+                                    </Border>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

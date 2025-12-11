@@ -1,0 +1,28 @@
+To: droukathicham@gmail.com
+Subject: 🚗 Demande de Location Reçue - CarRental
+Date: 10/12/2025 15:51:09
+
+
+Bonjour,
+
+Votre demande de location a été reçue avec succès !
+
+📋 DÉTAILS DE LA RÉSERVATION
+════════════════════════════════
+🚗 Véhicule: Porsche Cayenne
+📅 Date de début: 11/12/2025
+📅 Date de fin: 13/12/2025
+📆 Durée: 2 jour(s)
+💰 Prix total: 560,00 €
+🔖 Numéro de réservation: #6011
+
+⏳ PROCHAINE ÉTAPE
+════════════════════════════════
+Veuillez procéder au paiement pour confirmer votre réservation.
+
+Merci de votre confiance !
+L'équipe CarRental
+
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)

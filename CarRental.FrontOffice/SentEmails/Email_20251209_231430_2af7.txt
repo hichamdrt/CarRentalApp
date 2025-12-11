@@ -1,0 +1,8 @@
+To: droukathicham@gmail.com
+Subject: Booking Confirmation
+Date: 09/12/2025 23:14:30
+
+Your booking #1002 has been created.
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)
