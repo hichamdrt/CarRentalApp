@@ -262,3 +262,4 @@ C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.FrontOffice\bi
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.FrontOffice\obj\Debug\net9.0\CarRenta.8A9DCE24.Up2Date
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.FrontOffice\obj\Debug\net9.0\CarRental.FrontOffice.genruntimeconfig.cache
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.FrontOffice\obj\Debug\net9.0\ref\CarRental.FrontOffice.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.FrontOffice\obj\Debug\net9.0\CarRental.FrontOffice.sourcelink.json

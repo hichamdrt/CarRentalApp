@@ -1,0 +1,28 @@
+To: droukathicham@gmail.com
+Subject: 🚗 Demande de Location Reçue - CarRental
+Date: 18/12/2025 21:41:31
+
+
+Bonjour,
+
+Votre demande de location a été reçue avec succès !
+
+📋 DÉTAILS DE LA RÉSERVATION
+════════════════════════════════
+🚗 Véhicule: Mercedes S-Class
+📅 Date de début: 19/12/2025
+📅 Date de fin: 21/12/2025
+📆 Durée: 2 jour(s)
+💰 Prix total: 500,00 €
+🔖 Numéro de réservation: #6016
+
+⏳ PROCHAINE ÉTAPE
+════════════════════════════════
+Veuillez procéder au paiement pour confirmer votre réservation.
+
+Merci de votre confiance !
+L'équipe CarRental
+
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)

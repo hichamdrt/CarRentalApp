@@ -301,6 +301,66 @@ namespace CarRental.Data.Migrations
                             Model = "ES 350",
                             VehicleTypeId = 3,
                             Year = 2024
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Brand = "Honda",
+                            DailyRate = 55.00m,
+                            ImageUrl = "https://images.unsplash.com/photo-1590362891991-f776e747a588?q=80&w=1000&auto=format&fit=crop",
+                            IsAvailable = false,
+                            LicensePlate = "HON-CIV-11",
+                            Model = "Civic",
+                            VehicleTypeId = 1,
+                            Year = 2023
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Brand = "Audi",
+                            DailyRate = 180.00m,
+                            ImageUrl = "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=1000&auto=format&fit=crop",
+                            IsAvailable = false,
+                            LicensePlate = "AUDI-Q7-12",
+                            Model = "Q7",
+                            VehicleTypeId = 2,
+                            Year = 2024
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Brand = "Mercedes",
+                            DailyRate = 220.00m,
+                            ImageUrl = "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1000&auto=format&fit=crop",
+                            IsAvailable = false,
+                            LicensePlate = "BENZ-E-13",
+                            Model = "E-Class",
+                            VehicleTypeId = 3,
+                            Year = 2024
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Brand = "Nissan",
+                            DailyRate = 60.00m,
+                            ImageUrl = "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=1000&auto=format&fit=crop",
+                            IsAvailable = false,
+                            LicensePlate = "NIS-ALT-14",
+                            Model = "Altima",
+                            VehicleTypeId = 1,
+                            Year = 2023
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Brand = "Jeep",
+                            DailyRate = 165.00m,
+                            ImageUrl = "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop",
+                            IsAvailable = false,
+                            LicensePlate = "JEEP-WR-15",
+                            Model = "Wrangler",
+                            VehicleTypeId = 2,
+                            Year = 2024
                         });
                 });
 

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Su7xdLWf7x8=",
+  "dgSpecHash": "qikS7WeIVmc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\drouk\\.gemini\\antigravity\\scratch\\CarRentalApp\\CarRental.frontOffice\\CarRental.FrontOffice.csproj",
+  "projectFilePath": "C:\\Users\\drouk\\.gemini\\antigravity\\scratch\\CarRentalApp\\CarRental.FrontOffice\\CarRental.FrontOffice.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\drouk\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\drouk\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

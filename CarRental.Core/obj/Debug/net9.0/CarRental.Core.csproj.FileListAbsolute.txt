@@ -29,3 +29,4 @@ C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Core\obj\Debug
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Core\obj\Debug\net9.0\refint\CarRental.Core.dll
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Core\obj\Debug\net9.0\CarRental.Core.pdb
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Core\obj\Debug\net9.0\ref\CarRental.Core.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Core\obj\Debug\net9.0\CarRental.Core.sourcelink.json

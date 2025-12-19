@@ -34,3 +34,4 @@ C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Data\obj\Debug
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Data\obj\Debug\net9.0\CarRental.Data.pdb
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Data\obj\Debug\net9.0\CarRental.Data.genruntimeconfig.cache
 C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Data\obj\Debug\net9.0\ref\CarRental.Data.dll
+C:\Users\drouk\.gemini\antigravity\scratch\CarRentalApp\CarRental.Data\obj\Debug\net9.0\CarRental.Data.sourcelink.json

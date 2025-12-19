@@ -1,0 +1,36 @@
+To: droukathicham@gmail.com
+Subject: ✅ Paiement Confirmé - Réservation #{booking.Id} - CarRental
+Date: 12/12/2025 20:21:05
+
+
+Bonjour,
+
+🎉 FÉLICITATIONS ! Votre paiement a été accepté !
+
+Votre réservation est maintenant CONFIRMÉE.
+
+📋 RÉCAPITULATIF DE VOTRE RÉSERVATION
+════════════════════════════════════════
+🚗 Véhicule: Mercedes S-Class
+📅 Date de début: 13/12/2025
+📅 Date de fin: 15/12/2025
+📆 Durée: 2 jour(s)
+💳 Montant payé: 500,00 €
+🔖 Numéro de réservation: #6013
+✅ Statut: Confirmée
+
+📍 RETRAIT DU VÉHICULE
+════════════════════════════════════════
+Présentez-vous à notre agence avec:
+• Une pièce d'identité valide
+• Votre permis de conduire
+• Ce numéro de réservation: #6013
+
+Vous pouvez télécharger votre contrat de location depuis votre espace client.
+
+Merci pour votre confiance !
+L'équipe CarRental
+
+
+----------------------------
+(This is a simulated email saved by CarRentalApp)
